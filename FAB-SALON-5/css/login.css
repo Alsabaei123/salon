@@ -1,0 +1,142 @@
+@import url("https://fonts.googleapis.com/css2?family=Cairo&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=El+Messiri&display=swap");
+
+body {
+  font-family: "Cairo", sans-serif;
+  background-color: #faf7f7;
+}
+
+/* Main Containers */
+
+.main,
+.main2 {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  padding: 25px;
+}
+
+.main {
+  width: 360px;
+  min-height: 520px;
+}
+
+.main2 {
+  width: 40%;
+  min-height: 50%;
+}
+
+/* Labels */
+
+label {
+  color: #524848;
+  font-size: 20px;
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Inputs */
+
+input,
+textarea {
+  width: 85%;
+  height: 40px;
+  background: #f3f3f3;
+  display: block;
+  margin: 15px auto;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #f22324;
+  background: #ffffff;
+}
+
+/* Buttons */
+
+button {
+  width: 70%;
+  height: 45px;
+  margin: 20px auto;
+  display: block;
+  background-color: rgba(132, 178, 238, 0.95);
+  color: #ffffff;
+  border: none;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #d61616, #a80f0f);
+}
+
+/* Add Service */
+
+.AddSer input {
+  width: 70%;
+}
+
+.AddSer button {
+  width: 40%;
+}
+
+/* Login Card */
+
+.login {
+  background: #fdf0f0;
+  border-radius: 25px;
+  padding: 20px;
+  transition: 0.6s ease;
+}
+
+.login label {
+  color: #cabbbb;
+}
+
+/* Overlay */
+
+.olay {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  right: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  transition: 0.5s;
+}
+
+.olay .main,
+.olay .main2 {
+  margin-top: 8%;
+}
+
+/* Menu Button */
+
+.menu {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+}
+
+.menu button {
+  background: transparent;
+  border: none;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .main2 {
+    width: 90%;
+  }
+}

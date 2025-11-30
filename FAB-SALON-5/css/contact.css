@@ -1,0 +1,68 @@
+.layout_padding {
+padding-top: 50px;
+padding-bottom: 50px;
+}
+
+
+.contact_section {
+background-color: #d1d4db;
+background-size: cover;
+color: #ffffff;
+}
+
+
+.contact_section .heading_container {
+align-items: center;
+text-align: center;
+margin-bottom: 45px;
+}
+
+
+.contact_section .heading_container h2 {
+color: #1c0202;
+}
+
+
+.contact_section .form_container form .form-control {
+border: none;
+background-color: #ffffff;
+outline: none;
+box-shadow: none;
+padding-left: 20px;
+height: 45px;
+margin: 5px 0;
+border-radius: 0;
+}
+
+
+.contact_section .form_container form #inputMessage {
+height: 90px;
+}
+
+
+.contact_section .form_container form a {
+display: inline-block;
+padding: 10px 65px;
+background-color: #f22324;
+color: #ffffff;
+border-radius: 0;
+border: 1px solid #f22324;
+text-transform: uppercase;
+box-shadow: none;
+outline: none;
+margin-top: 15px;
+font-size: 15px;
+font-weight: bold;
+}
+
+
+.contact_section .form_container form a:hover {
+background-color: transparent;
+color: #f22324;
+}
+
+
+.contact_section .contact_items {
+margin-top: 75px;
+display: flex;
+}

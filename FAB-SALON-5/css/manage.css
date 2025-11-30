@@ -1,0 +1,57 @@
+.landing {
+    /* background-image: url(../images/landing.jpg); */
+    background-color:  #ffebe4;;
+    height: 100%;
+    position: relative;
+  }
+
+table{
+	border-collapse:collapse;
+    background-color: rgb(253, 253, 253);
+    box-shadow: 1px 1px 1px #000;
+}
+
+.tbox{
+    padding-left: 25%;
+    padding-top: 5%;
+}
+
+tr,td,th{
+	padding:10px;
+}
+
+.btnr{
+	border-radius:5px;
+	padding:5px;
+	background:#ff0000;
+	color:white;
+	box-shadow: 1px 1px 1px #000;
+}
+
+.btnr:hover{
+	border-radius:5px;
+	padding:5px;
+	background:#ff5e5e;
+	color:white;
+}
+
+.error{
+	background:#ff1515;
+	color:white;
+	line-height:30px;
+	border-radius:5px;
+	height:30px;
+	text-align:center;
+	margin-bottom:10px;
+}
+
+.success{
+	background:green;
+	color:white;
+	line-height:30px;
+	border-radius:5px;
+	height:30px;
+	text-align:center;
+	margin-bottom:10px;
+}
+
